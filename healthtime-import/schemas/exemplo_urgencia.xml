@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmergencyReport>
+  <Header>
+    <HospitalId>151</HospitalId> 
+    
+    <HospitalName>Hospital de Santa Maria</HospitalName>
+    
+    <SubmissionTime>2025-12-31T14:30:00</SubmissionTime>
+  </Header>
+
+  <Services>
+    <Service>
+      <Type code="URGGER">Urgência Geral</Type>
+      
+      <Address>Avenida Professor Egas Moniz, 1649-035 Lisboa</Address>
+      
+      <Status>Aberta</Status>
+
+      <Triage>
+        <Level color="Red">
+          <WaitingCount>0</WaitingCount>
+          <UnderObservationCount>2</UnderObservationCount>
+          <AverageWaitTimeMinutes>0</AverageWaitTimeMinutes>
+        </Level>
+
+        <Level color="Orange">
+          <WaitingCount>5</WaitingCount>
+          <UnderObservationCount>10</UnderObservationCount>
+          <AverageWaitTimeMinutes>15</AverageWaitTimeMinutes>
+        </Level>
+
+        <Level color="Yellow">
+          <WaitingCount>12</WaitingCount>
+          <UnderObservationCount>15</UnderObservationCount>
+          <AverageWaitTimeMinutes>45</AverageWaitTimeMinutes>
+        </Level>
+
+        <Level color="Green">
+          <WaitingCount>8</WaitingCount>
+          <UnderObservationCount>4</UnderObservationCount>
+          <AverageWaitTimeMinutes>120</AverageWaitTimeMinutes>
+        </Level>
+
+        <Level color="Blue">
+          <WaitingCount>0</WaitingCount>
+          <UnderObservationCount>1</UnderObservationCount>
+          <AverageWaitTimeMinutes>0</AverageWaitTimeMinutes>
+        </Level>
+      </Triage>
+    </Service>
+  </Services>
+</EmergencyReport>

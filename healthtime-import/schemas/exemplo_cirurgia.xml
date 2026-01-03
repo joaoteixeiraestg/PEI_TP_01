@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SurgeryReport>
+  <Header>
+    <HospitalId>151</HospitalId>
+    <HospitalName>Hospital de Santa Maria</HospitalName>
+    <ReferencePeriod>
+        <Year>2025</Year>
+        <Month>Janeiro</Month>
+    </ReferencePeriod>
+    <SubmissionDate>2025-02-02T10:00:00</SubmissionDate>
+  </Header>
+
+  <Surgeries>
+    <SurgeryEntry>
+      <SpecialtyName>Cirurgia Geral</SpecialtyName>
+      
+      <WaitListCounts>
+          <General>80</General>          <NonOncological>70</NonOncological>
+          <Oncological>10</Oncological>
+      </WaitListCounts>
+
+      <AverageWaitTimeDays>
+          <General>180.5</General>       
+          <Oncological>25.0</Oncological> 
+      </AverageWaitTimeDays>
+    </SurgeryEntry>
+
+    <SurgeryEntry>
+      <SpecialtyName>Oftalmologia</SpecialtyName>
+      <WaitListCounts>
+          <General>200</General>
+          <NonOncological>200</NonOncological>
+          <Oncological>0</Oncological>
+      </WaitListCounts>
+      <AverageWaitTimeDays>
+          <General>365.0</General>
+          <Oncological>0.0</Oncological>
+      </AverageWaitTimeDays>
+    </SurgeryEntry>
+  </Surgeries>
+</SurgeryReport>

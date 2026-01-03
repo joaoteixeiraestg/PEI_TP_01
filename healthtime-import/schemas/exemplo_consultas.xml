@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConsultationReport>
+  <Header>
+    <HospitalId>151</HospitalId>
+    <HospitalName>Hospital de Santa Maria</HospitalName>
+    <ReferencePeriod>
+        <Year>2025</Year>
+        <Month>Janeiro</Month> 
+    </ReferencePeriod>
+    <SubmissionDate>2025-02-02T10:00:00</SubmissionDate>
+  </Header>
+
+  <Specialties>
+    <SpecialtyEntry>
+      <Name>Cardiologia</Name>
+      
+      <TargetPopulation>Adulto</TargetPopulation>
+
+      <WaitListCounts>
+          <General>50</General>          <NonOncological>45</NonOncological> <Oncological>5</Oncological>    </WaitListCounts>
+
+      <AverageWaitTimeDays>
+          <Normal>120.5</Normal>        <Priority>30.0</Priority>     <VeryPriority>10.0</VeryPriority> </AverageWaitTimeDays>
+    </SpecialtyEntry>
+    
+    <SpecialtyEntry>
+      <Name>Pediatria</Name>
+      <TargetPopulation>Crianca</TargetPopulation>
+      <WaitListCounts>
+          <General>10</General>
+          <NonOncological>10</NonOncological>
+          <Oncological>0</Oncological>
+      </WaitListCounts>
+      <AverageWaitTimeDays>
+          <Normal>15.0</Normal>
+          <Priority>2.0</Priority>
+          <VeryPriority>0.5</VeryPriority>
+      </AverageWaitTimeDays>
+    </SpecialtyEntry>
+  </Specialties>
+</ConsultationReport>
